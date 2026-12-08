@@ -15,8 +15,9 @@ Finland has 809 public road cameras, but only about 1 in 5 has a road-surface se
 | **90-second video** | _coming soon_ |
 | **Status** | In active development, winter 2026–27 · see [Project Timeline](docs/Project_Timeline.md) |
 
-![Keli Live screenshot](docs/img/screenshot.png)
-<!-- replace with a real screenshot after the first deployment -->
+<p align="center">
+  <img src="docs/media/keli-live-demo.webp" width="1000" alt="Keli Live demo: road-condition map of Finland, camera panel with hazard and sensor readings, Finnish UI, dark basemap and the Drive game">
+</p>
 
 ---
 

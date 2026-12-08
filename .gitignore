@@ -230,6 +230,9 @@ __marimo__/
 *.jpeg
 *.png
 data/
+# Raw screen recordings; the README uses the compressed docs/media/keli-live-demo.webp
+*.mov
+*.mp4
 *.pt
 *.onnx
 *.safetensors

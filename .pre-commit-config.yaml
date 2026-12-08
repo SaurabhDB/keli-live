@@ -8,6 +8,8 @@ repos:
       - id: check-toml
       - id: check-added-large-files
         args: ["--maxkb=500"]
+        # README demo animations are reviewed by hand; everything else stays under 500 KB.
+        exclude: ^docs/media/
       - id: detect-private-key
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.17.6
