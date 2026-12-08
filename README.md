@@ -4,6 +4,9 @@
 
 Finland has 809 public road cameras, but only about 1 in 5 has a road-surface sensor next to it. Keli Live learns from the cameras that do and reads road conditions (dry, wet, slush, snow, ice risk) from the images of all the others. The map updates every 10 minutes, and an AI assistant explains the risk on your route in plain language.
 
+<img width="1680" height="878" alt="image" src="https://github.com/user-attachments/assets/df9f4a7c-3be7-4493-9e5c-a4571e41bebe" />
+
+
 > *Keli* is Finnish for road and driving conditions.
 
 | | |
